@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewprt" content="width=devic-width,initial-scale=1"/>
+  <title>Dashboard | Ethio Salary Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard">
+  <h2>Salary Calculator Dashboard</h2>
+
+  <div class="form-area">
+    <label for="gross">Enter your Gross Salary (ETB):</label>
+    <input type="number" id="gross" placeholder="e.g. 12000">
+    <button onclick="calculateSalary()">Calculate</button>
+  </div>
+
+  <div class="results">
+    <p>🧾 <strong>Tax:</strong> <span id="tax">-</span></p>
+    <p>🏦 <strong>Pension (7%):</strong> <span id="pension">-</span></p>
+    <p>💰 <strong>Net Salary:</strong> <span id="net">-</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
